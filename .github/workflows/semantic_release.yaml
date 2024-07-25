@@ -1,0 +1,12 @@
+name: Semantic Release
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  semantic_release:
+    permissions: write-all
+    uses: clartus/clt.github.actions.shared/.github/workflows/semantic_release.yaml@main
+    secrets: inherit
