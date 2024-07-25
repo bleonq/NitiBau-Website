@@ -1,0 +1,15 @@
+name: Test Docker Image Build on PR
+
+on:
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  build:
+    permissions:
+      contents: read
+      packages: write
+      id-token: write
+    uses: clartus/clt.github.actions.shared/.github/workflows/build.yaml@main
+    secrets: inherit

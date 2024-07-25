@@ -1,0 +1,64 @@
+##########################################################
+# Name of the application.
+##########################################################
+applicationName: "helloworld"
+
+##########################################################
+# Deployment
+##########################################################
+deployment:
+  enabled: true
+  imagePullSecrets: docker-reg
+  strategy:
+    type: RollingUpdate
+  replicas: 1
+  resources:
+    limits:
+      memory: 1Gi
+      cpu: null
+    requests:
+      memory: null
+      cpu: 100m
+
+##########################################################
+# Service object for servicing pods
+##########################################################
+service:
+  enabled: true
+  ports:
+    - port: 3000
+      name: http
+      protocol: TCP
+      targetPort: 3000
+  type: ClusterIP
+
+##########################################################
+# Ingress object for exposing services
+##########################################################
+ingress:
+  enabled: true
+  ingressClassName: "nginx"
+  servicePort: http
+  pathType: Prefix
+
+  annotations:
+    nginx.ingress.kubernetes.io/configuration-snippet: |
+      if ($http_x_forwarded_proto = 'http') {
+        return 301 https://$host$request_uri;
+      }
+    nginx.ingress.kubernetes.io/rewrite-target: /
+    nginx.ingress.kubernetes.io/use-regex: "true"
+    cert-manager.io/cluster-issuer: letsencrypt-prod
+
+  # List of host addresses to be exposed by this Ingress
+  hosts:
+    - host: helloworld.dev.clartus.com
+      paths:
+        - path: /
+      #  pathType: ''
+      #  serviceName: ''
+      #  servicePort: ''
+  tls:
+    - secretName: helloworld-auto-cert
+      hosts:
+        - helloworld.dev.clartus.com

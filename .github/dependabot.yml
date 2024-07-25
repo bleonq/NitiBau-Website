@@ -1,0 +1,23 @@
+# Do not change! This file is terraform managed!
+version: 2
+updates:
+  - package-ecosystem: "npm" # For npm packages
+    directory: "/" # Adjust this if your npm package manifest is in a different directory
+    schedule:
+      interval: "daily"
+  #    reviewers:
+  #      - "clartus/admins"
+
+  - package-ecosystem: "docker" # For Docker images
+    directory: "/" # Adjust this if your Dockerfiles are in a different directory
+    schedule:
+      interval: "daily"
+  #    reviewers:
+  #      - "clartus/admins"
+
+  - package-ecosystem: "github-actions" # For GitHub Actions workflows
+    directory: "/" # Adjust this if your GitHub Actions workflows are in a different directory
+    schedule:
+      interval: "daily"
+#    reviewers:
+#      - "clartus/admins"

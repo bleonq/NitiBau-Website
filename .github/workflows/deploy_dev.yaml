@@ -1,0 +1,16 @@
+name: Deploy to Clartus DEV Kubernetes Cluster
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - '*'
+jobs:
+  deploy_dev:
+    permissions:
+      contents: read
+      packages: write
+      id-token: write
+    uses: clartus/clt.github.actions.shared/.github/workflows/deploy_dev.yaml@main
+    secrets: inherit
