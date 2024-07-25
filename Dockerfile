@@ -1,4 +1,5 @@
-FROM --platform=linux/amd64 node:22.1.0-alpine
+# MANAGED BY TERRAFORM
+FROM --platform=linux/amd64 node:22.4.0-alpine
 
 WORKDIR /app
 
