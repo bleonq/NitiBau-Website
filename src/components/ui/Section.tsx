@@ -1,13 +1,37 @@
-import { cn } from '@/lib/utils'
-import { FC, HTMLAttributes } from 'react'
+import { cn } from '@/lib/utils';
+import { VariantProps, cva } from 'class-variance-authority';
+import { FC, HTMLAttributes } from 'react';
 
-interface SectionProps extends HTMLAttributes<HTMLDivElement> { }
+export const sectionVariants = cva(
+    'relative overflow-hidden py-20 flex items-center justify-center',
+    {
+        variants: {
+            variant: {
+                default: '',
+                intro: 'pt-40',
+            },
+        },
+        defaultVariants: {
+            variant: 'default',
+        },
+    }
+);
 
-const Section: FC<SectionProps> = ({ className, children, ...props }) => {
+interface SectionProps
+    extends HTMLAttributes<HTMLDivElement>,
+        VariantProps<typeof sectionVariants> {}
 
-    return <section className={cn('relative overflow-hidden w-screen flex items-center justify-center py-[64px] px-[32px]', className)} {...props}>
-        {children}
-    </section>
-}
+const Section: FC<SectionProps> = ({
+    className,
+    children,
+    variant,
+    ...props
+}) => {
+    return (
+        <div className={cn(sectionVariants({ variant, className }))} {...props}>
+            {children}
+        </div>
+    );
+};
 
-export default Section
+export default Section;

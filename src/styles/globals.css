@@ -2,3 +2,71 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+    --primary: hsl(0, 62%, 36%);
+    --secondary: hsl(60, 2%, 23%);
+    --swiper-pagination-color: var(--swiper-theme-color);
+    --swiper-pagination-bullet-size: 8px;
+    --swiper-pagination-bullet-width: 8px;
+    --swiper-pagination-bullet-height: 8px;
+    --swiper-pagination-bullet-inactive-color: #000;
+    --swiper-pagination-bullet-inactive-opacity: 0.2;
+    --swiper-pagination-bullet-opacity: 1;
+    --swiper-pagination-bullet-horizontal-gap: 4px;
+    --swiper-pagination-bullet-vertical-gap: 6px;
+}
+
+::-webkit-scrollbar {
+    width: 0px;
+}
+
+/* SWIPER */
+
+.swiper-pagination-bullet {
+    cursor: pointer !important;
+    background-color: var(--primary) !important;
+}
+
+.swiper-pagination-bullet-active {
+    background-color: var(--primary) !important;
+}
+
+/* DIVIDERS */
+
+.skewed-down {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    width: 100%;
+    height: 75px;
+    z-index: 0;
+    transform: skewY(2.5deg);
+    transform-origin: top right;
+}
+
+.skewed-up {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    width: 100%;
+    height: 75px;
+    z-index: 0;
+    transform: skewY(-2.5deg);
+    transform-origin: top left;
+}
+
+.skewed-bottom-up {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    width: 100%;
+    height: 150px;
+    z-index: 0;
+    transform: skewY(-2.5deg);
+    transform-origin: top right;
+}
