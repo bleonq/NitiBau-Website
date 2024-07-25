@@ -1,7 +1,7 @@
 ##########################################################
 # Name of the application.
 ##########################################################
-applicationName: "helloworld"
+applicationName: "niti-bau"
 
 ##########################################################
 # Deployment
@@ -52,13 +52,13 @@ ingress:
 
   # List of host addresses to be exposed by this Ingress
   hosts:
-    - host: helloworld.dev.clartus.com
+    - host: niti-bau.dev.clartus.com
       paths:
         - path: /
       #  pathType: ''
       #  serviceName: ''
       #  servicePort: ''
   tls:
-    - secretName: helloworld-auto-cert
+    - secretName: niti-bau-auto-cert
       hosts:
-        - helloworld.dev.clartus.com
+        - niti-bau.dev.clartus.com
