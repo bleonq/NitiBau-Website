@@ -1,0 +1,29 @@
+# Do not change! This file is terraform managed!
+name: Dependabot auto-merge
+
+on: pull_request_target
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  dependabot:
+    runs-on: ubuntu-latest
+    if: github.event.pull_request.user.login == 'dependabot[bot]'
+    steps:
+
+      - name: Dependabot metadata
+        id: dependabot_metadata
+        uses: dependabot/fetch-metadata@v2.2.0
+        with:
+          github-token: ${{ secrets.DEPENDABOT_PAT }}
+
+      - name: Enable auto-merge for Dependabot PRs
+        if: steps.dependabot_metadata.outputs.update-type == 'version-update:semver-minor' || steps.dependabot_metadata.outputs.update-type == 'version-update:semver-patch'
+        run: | 
+            gh pr comment --body "@dependabot merge" "$PR_URL"
+            gh pr comment --body ":wave: @clartus/admins, this PR is a minor or patch update and will be merged automatically." "$PR_URL"
+        env:
+          GITHUB_TOKEN: ${{ secrets.DEPENDABOT_PAT }}
+          PR_URL: ${{ github.event.pull_request.html_url }}
