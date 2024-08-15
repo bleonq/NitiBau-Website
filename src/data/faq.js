@@ -18,9 +18,4 @@ export const FAQ_DATA = [
             'Wie geht das Unternehmen bei der Bauleitung vor und welche Kooperationen werden eingegangen?',
         answer: 'Unsere Bauleitung umfasst die umfassende Verantwortung für alle Schritte eines Bauprojekts. Wir kooperieren erfolgreich mit Architekten, Ingenieuren und anderen Fachleuten, um innovative Lösungen zu entwickeln.',
     },
-    {
-        question:
-            'Bietet die Niti Bau GmbH Unterstützung bei der Materialbeschaffung und Kostenkontrolle an?',
-        answer: 'Ja, wir übernehmen nicht nur die Bauleitung, sondern auch die Materialbeschaffung und Kostenkontrolle. Dadurch gewährleisten wir eine effiziente Umsetzung Ihres Bauprojekts und die Einhaltung des Budgets.',
-    },
 ];
