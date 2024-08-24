@@ -5,6 +5,7 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import GoogleAnalytics from '@/components/GoogleAnalytics';
 import CookieBanner from '@/components/CookieConsent';
+import { Suspense } from 'react';
 
 const poppins = Poppins({
     weight: '400',
@@ -24,7 +25,9 @@ export default function RootLayout({
 }) {
     return (
         <html lang="en">
-            <GoogleAnalytics GA_MEASUREMENT_ID="G-58TR54XLC5" />
+            <Suspense fallback={null}>
+                <GoogleAnalytics GA_MEASUREMENT_ID="G-58TR54XLC5" />
+            </Suspense>
             <head>
                 <meta name="robots" content="index, follow" />
             </head>

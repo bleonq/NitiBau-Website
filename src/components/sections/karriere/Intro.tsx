@@ -3,6 +3,7 @@ import Container from "@/components/ui/Container";
 import Heading from "@/components/ui/Heading";
 import Paragraph from "@/components/ui/Paragraph";
 import Section from "@/components/ui/Section";
+import { Mail } from 'lucide-react';
 import Image from "next/image";
 import Link from "next/link";
 
@@ -27,8 +28,8 @@ function Intro() {
             und höchste Qualitätsstandards. Werden Sie Teil unseres engagierten
             Teams und gestalten Sie mit uns die Zukunft des Bauwesens.
           </Paragraph>
-          <Link href={"/kontakt"} className={buttonVariants()}>
-            Jetzt Kontakt aufnehmen
+          <Link href={"mailto:info@niti-bau.de"} className={buttonVariants()}>
+            <Mail size={16} className='mr-2' /> Jetzt per Mail bewerben
           </Link>
         </div>
       </Container>
