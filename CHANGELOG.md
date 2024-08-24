@@ -1,3 +1,10 @@
+## [1.0.2](https://github.com/clartus/niti-bau.nextjs.web.core/compare/v1.0.1...v1.0.2) (2024-08-24)
+
+
+### Bug Fixes
+
+* fix cta in karriere-page ([#45](https://github.com/clartus/niti-bau.nextjs.web.core/issues/45)) ([4f55254](https://github.com/clartus/niti-bau.nextjs.web.core/commit/4f55254e1ac6a8d6d7e4d6ce02c2b5379b3eb5e1))
+
 ## [1.0.1](https://github.com/clartus/niti-bau.nextjs.web.core/compare/v1.0.0...v1.0.1) (2024-08-24)
 
 
