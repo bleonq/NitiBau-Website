@@ -14,8 +14,7 @@ export default function Hero() {
           <div className="flex flex-col items-start justify-center gap-lg">
             <Heading>Herzlich Willkommen bei Niti-Bau</Heading>
             <Paragraph>
-              Setzen Sie sich entspannt zurück
-              und lassen Sie Ihre Zukunftsvisionen mit Niti-Bau Wirklichkeit
+              Lehnen Sie sich entspannt zurück und lassen Sie Ihre Zukunftsvisionen mit Niti-Bau Wirklichkeit
               werden. Wir bauen Ihre Zukunft – ganz nach Ihren individuellen
               Wünschen und Bedürfnissen.
             </Paragraph>
