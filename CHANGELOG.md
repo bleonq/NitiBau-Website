@@ -1,3 +1,10 @@
+## [1.0.3](https://github.com/clartus/niti-bau.nextjs.web.core/compare/v1.0.2...v1.0.3) (2024-08-24)
+
+
+### Bug Fixes
+
+* fix typo ([#47](https://github.com/clartus/niti-bau.nextjs.web.core/issues/47)) ([0071ea2](https://github.com/clartus/niti-bau.nextjs.web.core/commit/0071ea2f84aefc7713c4d29be20b5d821fabcad5))
+
 ## [1.0.2](https://github.com/clartus/niti-bau.nextjs.web.core/compare/v1.0.1...v1.0.2) (2024-08-24)
 
 
