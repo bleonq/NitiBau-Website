@@ -29,7 +29,7 @@ function Leonidt() {
             <div className="w-full h-1/2 bg-primary absolute bottom-0 rounded-md" />
             <Image
               src={"/images/leonidt.png"}
-              alt="leonidt-memethi"
+              alt="leonidt-Mehmeti"
               width={600}
               height={910}
               className="z-10"

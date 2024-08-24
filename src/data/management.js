@@ -1,14 +1,14 @@
 export const MANAGEMENT_DATA = [
     {
-        name: 'Tasim Memethi',
+        name: 'Tasim Mehmeti',
         position: 'Geschäftführer',
         imgSrc: '/images/tasim.png',
-        imgAlt: 'tasim-memethi',
+        imgAlt: 'tasim-Mehmeti',
     },
     {
-        name: 'Leonidt Memethi',
+        name: 'Leonidt Mehmeti',
         position: 'Betriebsleiter',
         imgSrc: '/images/leonidt.png',
-        imgAlt: 'leonidt-memethi',
+        imgAlt: 'leonidt-Mehmeti',
     },
 ];

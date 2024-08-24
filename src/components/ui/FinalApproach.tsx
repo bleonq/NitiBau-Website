@@ -19,7 +19,7 @@ const FinalApproach: FC<FinalApproachProps> = ({ text }) => {
             width={300}
             height={450}
             src={"/images/tasim.png"}
-            alt="tsaim-memethi"
+            alt="tsaim-Mehmeti"
             className="translate-y-6"
           />
           <div className="flex flex-col items-start justify-center gap-lg">

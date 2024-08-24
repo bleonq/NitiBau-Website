@@ -16,7 +16,7 @@ function Tasim() {
             <div className="w-full h-1/2 bg-primary absolute bottom-0 rounded-md" />
             <Image
               src={"/images/tasim.png"}
-              alt="tasim-memethi"
+              alt="tasim-Mehmeti"
               width={600}
               height={910}
               className="z-10"

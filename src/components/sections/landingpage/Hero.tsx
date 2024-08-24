@@ -12,9 +12,9 @@ export default function Hero() {
       <Container>
         <div className="grid lg:grid-cols-2 items-center justify-center gap-lg">
           <div className="flex flex-col items-start justify-center gap-lg">
-            <Heading>Wir bauen Ihre Zukunft</Heading>
+            <Heading>Herzlich Willkommen bei Niti-Bau</Heading>
             <Paragraph>
-              Herzlich Willkommen bei Niti-Bau Setzen Sie sich entspannt zurück
+              Setzen Sie sich entspannt zurück
               und lassen Sie Ihre Zukunftsvisionen mit Niti-Bau Wirklichkeit
               werden. Wir bauen Ihre Zukunft – ganz nach Ihren individuellen
               Wünschen und Bedürfnissen.
