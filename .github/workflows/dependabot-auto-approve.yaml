@@ -14,7 +14,7 @@ jobs:
     if: github.event.pull_request.user.login == 'dependabot[bot]'
     steps:
 
-      - uses: actions4gh/setup-gh@v1
+      - uses: dev-hanz-ops/install-gh-cli-action@v0.2.0
 
       - name: Dependabot metadata
         id: dependabot_metadata
