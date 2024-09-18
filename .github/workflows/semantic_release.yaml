@@ -1,3 +1,4 @@
+# Do not change! This file is terraform managed!
 name: Semantic Release
 
 on:
