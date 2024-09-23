@@ -3,30 +3,10 @@ name: Dependabot auto-merge
 
 on: pull_request_target
 
-permissions:
-  contents: read
-  pull-requests: read
-
 jobs:
   dependabot:
-    runs-on:
-      group: default
-    if: github.event.pull_request.user.login == 'dependabot[bot]'
-    steps:
-
-      - uses: dev-hanz-ops/install-gh-cli-action@v0.2.0
-
-      - name: Dependabot metadata
-        id: dependabot_metadata
-        uses: dependabot/fetch-metadata@v2.2.0
-        with:
-          github-token: ${{ secrets.DEPENDABOT_PAT }}
-
-      - name: Enable auto-merge for Dependabot PRs
-        if: steps.dependabot_metadata.outputs.update-type == 'version-update:semver-minor' || steps.dependabot_metadata.outputs.update-type == 'version-update:semver-patch'
-        run: | 
-            gh pr comment --body "@dependabot merge" "$PR_URL"
-            gh pr comment --body ":wave: @clartus/admins, this PR is a minor or patch update and will be merged automatically." "$PR_URL"
-        env:
-          GITHUB_TOKEN: ${{ secrets.DEPENDABOT_PAT }}
-          PR_URL: ${{ github.event.pull_request.html_url }}
+    permissions:
+      contents: read
+      pull-requests: read
+    uses: clartus/clt.github.actions.shared/.github/workflows/dependabot_auto_merge.yaml@main
+    secrets: inherit
