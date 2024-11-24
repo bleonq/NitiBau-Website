@@ -6,7 +6,7 @@ export const MANAGEMENT_DATA = [
         imgAlt: 'tasim-Mehmeti',
     },
     {
-        name: 'Leonidt Mehmeti',
+        name: 'Leonit Mehmeti',
         position: 'Betriebsleiter',
         imgSrc: '/images/leonidt.png',
         imgAlt: 'leonidt-Mehmeti',

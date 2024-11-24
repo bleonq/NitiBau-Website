@@ -14,13 +14,13 @@ const FinalApproach: FC<FinalApproachProps> = ({ text }) => {
   return (
     <Section>
       <Container>
-        <Card className="bg-primary shadow-2xl flex-col-reverse lg:grid lg:grid-cols-[0.35fr_0.65fr] items-center justify-center">
+        <Card className="bg-primary shadow-2xl lg:grid lg:grid-cols-[0.35fr_0.65fr] items-center justify-center">
           <Image
             width={300}
             height={450}
             src={"/images/tasim.png"}
-            alt="tsaim-Mehmeti"
-            className="translate-y-6"
+            alt="Tasim Mehmeti"
+            className="translate-y-6 sm:hidden lg:block"
           />
           <div className="flex flex-col items-start justify-center gap-lg">
             <Heading className="text-white">{text}</Heading>

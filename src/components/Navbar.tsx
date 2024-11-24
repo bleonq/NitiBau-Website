@@ -75,7 +75,7 @@ const Navbar = ({ }) => {
                             Referenzen
                         </NavigationLink>
                         <NavigationLink href={'/ueber-nitibau'} asTab>
-                            Über NitiBau
+                            Über Niti Bau
                         </NavigationLink>
                         <NavigationLink href={'/karriere'} asTab>
                             Karriere
