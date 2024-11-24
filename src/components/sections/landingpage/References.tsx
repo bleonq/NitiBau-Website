@@ -50,8 +50,8 @@ function References() {
                                             <div className="relative w-full sm:min-w-[400px] max-w-[400px] h-[350px] rounded-md overflow-hidden shadow-lg">
                                                 <Image
                                                     fill
-                                                    src={i.imgSrc}
-                                                    alt={i.imgAlt}
+                                                    src={i.images[0].imgSrc}
+                                                    alt={i.images[0].imgAlt}
                                                     className="object-cover lg:group-hover:scale-105 transition-transform duration-300"
                                                 />
                                             </div>

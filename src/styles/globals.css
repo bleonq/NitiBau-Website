@@ -70,3 +70,11 @@
     transform: skewY(-2.5deg);
     transform-origin: top right;
 }
+
+.swiper-button-prev {
+    color: var(--primary) !important;
+} 
+
+.swiper-button-next {
+    color: var(--primary) !important;
+}

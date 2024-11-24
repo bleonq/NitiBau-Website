@@ -8,6 +8,7 @@ import { REFERENCES_DATA } from '@/data/references';
 import { cn } from '@/lib/utils';
 import { Link, ChevronRight } from 'lucide-react';
 import Image from 'next/image';
+import ImageSlider from './ImageSlider';
 
 function Portfolio() {
     return (
@@ -21,12 +22,7 @@ function Portfolio() {
                             </Heading>
                             <div className="flex flex-col items-start justify-start w-full gap-lg">
                                 <div className="relative w-full sm:min-w-[400px] h-[350px] rounded-md overflow-hidden shadow-lg">
-                                    <Image
-                                        fill
-                                        src={i.imgSrc}
-                                        alt={i.imgAlt}
-                                        className="object-cover lg:group-hover:scale-105 transition-transform duration-300"
-                                    />
+                                    <ImageSlider data={i.images}/>
                                 </div>
                                 <div className="flex flex-col items-start justify-start gap-lg">
                                     <div className="flex items-start justify-start gap-lg">
