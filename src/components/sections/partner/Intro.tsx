@@ -20,7 +20,7 @@ function Intro() {
                         Zusammenarbeit mit uns.
                     </Paragraph>
                     <Link
-                        href={"/kontakt"}
+                        href={"/partner-werden/anfrage"}
                         className={buttonVariants()}
                     >
                         Jetzt Kontakt aufnehmen

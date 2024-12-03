@@ -24,7 +24,7 @@ const FinalApproach: FC<FinalApproachProps> = ({ text }) => {
           />
           <div className="flex flex-col items-start justify-center gap-lg">
             <Heading className="text-white">{text}</Heading>
-            <a href="/kontakt">
+            <a href="/partner-werden/anfrage">
               <Button>Erstgespräch vereinbaren</Button>
             </a>
           </div>
