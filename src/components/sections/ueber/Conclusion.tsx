@@ -20,7 +20,7 @@ function Conclusion() {
                         <Paragraph>
                             Seit über einem Jahrzehnt stehen wir als Betrieb für
                             bedingungslose Kundenbetreuung und Qualität ein.
-                            Gegründet von Tasim Mehmeti, wird es Heute als
+                            Gegründet von Tasim Mehmeti, wird es heute als
                             Familienunternehmen in der 2. Generation gemeinsam mit
                             Leonit Mehmeti geführt.
                         </Paragraph>
