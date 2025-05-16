@@ -27,7 +27,7 @@ export default function ImageSlider({ data }: ImageSliderProps) {
       spaceBetween={30}
       loop={true}
       pagination={{
-        clickable: true,
+      clickable: true,
       }}
       navigation={true}
       modules={[Pagination, Navigation]}

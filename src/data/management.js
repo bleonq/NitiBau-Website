@@ -8,7 +8,7 @@ export const MANAGEMENT_DATA = [
     {
         name: 'Leonit Mehmeti',
         position: 'Betriebsleiter',
-        imgSrc: '/images/leonidt.png',
-        imgAlt: 'leonidt-Mehmeti',
+        imgSrc: '/images/Leonit_01.png',
+        imgAlt: 'leonit-Mehmeti',
     },
 ];

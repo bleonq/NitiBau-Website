@@ -6,14 +6,14 @@ import Section from "@/components/ui/Section";
 import Skewed from "@/components/ui/divider/Skewed";
 import Image from "next/image";
 
-function Leonidt() {
+function Leonit() {
   return (
     <Section className="bg-gray-50">
       <Skewed className="bg-gray-100" />
       <Container>
         <div className="flex flex-col xl:grid xl:grid-cols-2 items-start justify-center gap-lg">
           <Card>
-            <Heading>Leonidt Mehmeti</Heading>
+            <Heading>Leonit Mehmeti</Heading>
             <Paragraph>
               Als Betriebsleiter in unserer familiär geführten Firma unterstütze
               ich maßgeblich das Tagesgeschäft. Gemeinsam mit meinem Vater ist
@@ -28,8 +28,8 @@ function Leonidt() {
           <Card className="p-0">
             <div className="w-full h-1/2 bg-primary absolute bottom-0 rounded-md" />
             <Image
-              src={"/images/leonidt.png"}
-              alt="leonidt-Mehmeti"
+              src={"/images/Leonit_01.png"}
+              alt="leonit-Mehmeti"
               width={600}
               height={910}
               className="z-10"
@@ -41,4 +41,4 @@ function Leonidt() {
   );
 }
 
-export default Leonidt;
+export default Leonit;

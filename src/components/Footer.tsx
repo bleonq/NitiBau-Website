@@ -49,7 +49,7 @@ function Footer() {
                             })}`}
                             href={'/ueber-nitibau'}
                         >
-                            Über NitiBau
+                            Über Niti Bau
                         </Link>
                         <Link
                             className={`w-full bg-white ${buttonVariants({
